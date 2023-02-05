@@ -16,6 +16,7 @@ const messages = [
 ];
 
 let lastPostTime = 0;
+
 let sendAnnouncement = false; // If the user is didn't went offline don't send announcement again, because he is still live.
 
 async function postToMastodon(status) {
@@ -87,6 +88,7 @@ async function checkStreamerStatus() {
     fs.writeFileSync("./lastPostTime.txt", now.toString());
   }
 }
+
 
 
 // Check the streamer status every 10 minutes
