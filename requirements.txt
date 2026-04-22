@@ -14,7 +14,7 @@
 # The future is here, and it's exhausting.
 ######################################################################
 twitchAPI==4.5.0
-Mastodon.py==2.1.4
+Mastodon.py==2.2.1
 boto3==1.42.39
 hvac==2.4.0
 atproto==0.0.65
